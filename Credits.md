@@ -1,5 +1,3 @@
-## credits / things used (this hud would not be remotely done if not for these people, massive props.)
-
 ### Hypnotize - m0rehud
 
 Preloader, References, Main Menu, Inventory, Payload, ItemPanel Methods, Killfeed/Engineer Textures, Medic Uber+Vacc display, Killstreak & 5CP Settings.
