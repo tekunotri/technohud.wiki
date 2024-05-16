@@ -18,6 +18,10 @@ WinPanel
 
 Engineer Build/Destroy, Spy Disguise Select
 
+### Griever - ToonHUD
+
+SourceScheme (mostly due to how easy it was to use, cheers!)
+
 ## Special Thanks
 
 HUDS.TF Discord - various troubleshooting and suggestions/feedback
