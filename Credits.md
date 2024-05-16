@@ -8,7 +8,7 @@ Class Selection, MOTD, Map Info Menu. (modified by me) and PZKPFW Killfeed Setti
 
 ### playmoo - BotHud
 
-Source Scheme, tf_english chat modifications
+(original) Source Scheme, tf_english chat modifications
 
 ### Shredder - c-sharp
 
