@@ -22,6 +22,10 @@ Engineer Build/Destroy, Spy Disguise Select
 
 SourceScheme (mostly due to how easy it was to use, cheers!)
 
+### mystt - bluerose2.5
+
+green overheal (0.37)
+
 ## Special Thanks
 
 HUDS.TF Discord - various troubleshooting and suggestions/feedback
