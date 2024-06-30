@@ -1,6 +1,6 @@
 ### Hypnotize - m0rehud
 
-Preloader, References, Main Menu, Inventory, Payload, ItemPanel Methods, Killfeed/Engineer Textures, TeamStatus, Medic Uber+Vacc display, Killstreak & 5CP Settings.
+Inspiration, Preloader, References, Main Menu, Inventory, Payload, ItemPanel Methods, VSH/Boss/Krampus Health Bars, Pd, PASS Time (Inspiration), Killfeed/Engineer Textures, TeamStatus, Medic Uber+Vacc display, Killstreak & 5CP Settings.
 
 ### amp-t - PaoloDefault & PZKPFW
 
