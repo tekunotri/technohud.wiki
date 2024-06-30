@@ -1,6 +1,34 @@
-### Hypnotize - m0rehud
+## This Hud would have not been possible if not for the help and references and elements from the people and huds below:
 
-Inspiration, Preloader, References, Main Menu, Inventory, Payload, ItemPanel Methods, VSH/Boss/Krampus Health Bars, Pd, PASS Time (Inspiration), Killfeed/Engineer Textures, TeamStatus, Medic Uber+Vacc display, Killstreak & 5CP Settings.
+### Hypnotize - m0rehud & lighthud
+Main Inspiration, coding style, and Lots of Element references and Elements listed in the dropdown below:
+<details>
+<summary>Elements Used:</summary>
+
+- Preloader
+ 
+- Main Menu (bits of it, mostly the 4 main buttons people use)
+
+- Inventory (basically stock but with m0rehud enhancements)
+
+- Payload (pre m0rehud 7.1 payload)
+
+- ItemPanel Inspiration 
+
+- VSH/Boss/Krampus Health Bars
+
+- Player Destruction (taken) & PASS Time (Inspiration) 
+
+- Killfeed/Engineer Textures 
+
+- TeamStatus in the Match Hud
+
+- Medic Uber+Vaccinator display 
+
+- Killstreak and finally 5CP smaller control point settings.
+
+- Loadout Item Borders from lighthud
+</details>
 
 ### amp-t - PaoloDefault & PZKPFW
 
@@ -8,7 +36,7 @@ Class Selection, MOTD, Map Info Menu. (modified by me) and PZKPFW Killfeed Setti
 
 ### playmoo - BotHud
 
-(original) Source Scheme, tf_english chat modifications
+Source Scheme (before 0.35), tf_english chat modifications
 
 ### Shredder - c-sharp
 
@@ -20,14 +48,16 @@ Engineer Build/Destroy, Spy Disguise Select
 
 ### Griever - ToonHUD
 
-SourceScheme (mostly due to how easy it was to use, cheers!)
+Current SourceScheme (mostly due to how easy it was to use, cheers!)
 
 ### mystt - bluerose2.5
 
-green overheal (0.37)
+green plus overheal (since 0.37)
 
 ## Special Thanks
 
 HUDS.TF Discord - various troubleshooting and suggestions/feedback
 
 moki - linux playtesting
+
+Peaches - letting me use the xhud item borders (even if they didn't make the cut)
