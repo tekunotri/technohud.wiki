@@ -3,7 +3,7 @@
 ### Hypnotize - m0rehud & lighthud
 Main Inspiration, coding style, and Lots of Element references and Elements listed in the dropdown below:
 <details>
-<summary>Elements Used:</summary>
+<summary>Elements Used</summary>
 
 - Preloader
  
