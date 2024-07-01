@@ -1,7 +1,7 @@
 ## This Hud would have not been possible if not for the help and references and elements from the people and huds below:
 
 ### Hypnotize - m0rehud, lighthud & hypnotize-hud
-Main Inspiration, coding style, customization system (hypnotize-hud) and Lots of Element references and Elements listed in the dropdown below:
+Main Inspiration, coding style, customization system (hypnotize-hud) and Lots of references and elements listed below:
 <details>
 <summary>Elements Used</summary>
 
