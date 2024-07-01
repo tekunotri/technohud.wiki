@@ -1,7 +1,7 @@
 ## This Hud would have not been possible if not for the help and references and elements from the people and huds below:
 
-### Hypnotize - m0rehud, lighthud & hypnotize-hud
-Main Inspiration, coding style, customization system (hypnotize-hud) and Lots of references and elements listed below:
+### Hypnotize - m0rehud, lighthud & hypnotizehud
+Main Inspiration, coding style, customization system (hypnotizehud inspired) and Lots of references and elements listed below:
 <details>
 <summary>Elements Used</summary>
 
@@ -37,7 +37,7 @@ Main Inspiration, coding style, customization system (hypnotize-hud) and Lots of
 
 ### amp-t - PaoloDefault & PZKPFW
 
-Class Selection, MOTD, Map Info Menu. (modified by me) and PZKPFW Killfeed Settings
+Team & Class Selection (modified), MOTD, Map Info Menu. (modified by me) and PZKPFW Killfeed Settings
 
 ### playmoo - BotHud
 
