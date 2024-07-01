@@ -1,7 +1,7 @@
 ## This Hud would have not been possible if not for the help and references and elements from the people and huds below:
 
-### Hypnotize - m0rehud & lighthud
-Main Inspiration, coding style, and Lots of Element references and Elements listed in the dropdown below:
+### Hypnotize - m0rehud, lighthud & hypnotize-hud
+Main Inspiration, coding style, customization system (hypnotize-hud) and Lots of Element references and Elements listed in the dropdown below:
 <details>
 <summary>Elements Used</summary>
 
@@ -25,9 +25,14 @@ Main Inspiration, coding style, and Lots of Element references and Elements list
 
 - Medic Uber+Vaccinator display 
 
-- Killstreak and finally 5CP smaller control point settings.
+- Killstreak 
+
+- 5CP smaller control point settings.
+
+- Taunt menu
 
 - Loadout Item Borders from lighthud
+
 </details>
 
 ### amp-t - PaoloDefault & PZKPFW
