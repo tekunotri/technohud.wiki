@@ -1,9 +1,11 @@
-## This Hud would have not been possible if not for the help and references and elements from the people and huds below:
+#HUD CREDITS
 
-### Hypnotize - m0rehud, lighthud & hypnotizehud
-Main Inspiration, coding style, customization system (hypnotizehud inspired) and Lots of references and elements listed below:
+This Hud would have not been possible if not for the help, references and elements from the people and huds below:
+
+### Hypnotize - m0rehud, lighthud & hypnotize hud
+Main Inspiration, coding style, customization system (hypnotize hud inspired) and Lots of references and elements listed below:
 <details>
-<summary>Elements Used</summary>
+<summary>Elements Used from m0rehud:</summary>
 
 - Preloader
  
