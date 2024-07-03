@@ -1,4 +1,4 @@
-#HUD CREDITS
+# HUD CREDITS
 
 This Hud would have not been possible if not for the help, references and elements from the people and huds below:
 
