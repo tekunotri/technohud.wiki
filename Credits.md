@@ -63,7 +63,7 @@ green plus overheal (since 0.37)
 
 ### Whisker - budhud
 
-custom speedometer, some references to dmg colors
+custom speedometer (the tools to make it, that is), some references to dmg colors
 
 ## Special Thanks
 
