@@ -6,11 +6,13 @@ if you don't like that/want to remove/change the game icon, here's how:
 
 In order to disable :
 
-* Navigate to the `resource` folder and find the file named `game.ico` then delete it to restore the original game icon
+* Navigate to the `resource` folder and find the file named `game.ico` then delete it to restore the original game icon (pictured below)
+
+![](https://i.imgur.com/f00xVOH.png)
 
 In order to make your own:
 
-**NOTE: YOUR ICON MUST BE 128x128 PREFERABLY, OTHER SIZES ARE UNTESTED ATM**
+**NOTE: i only tested this with a 128x128 picture file, i'm not sure if other sizes work**
 
 * get any picture file, ideally `128x128` in size (or change size of it in your picture editing software of preference)
 * after you've done that, you need to convert your picture into an `.ico` file using whatever means you prefer (website, imagemagick, etc)
