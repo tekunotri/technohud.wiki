@@ -76,6 +76,10 @@ custom speedometer (the tools to make it, that is)
 
 some references to dmg colors
 
+### Lullaby - MichiHUD
+
+loading screen (i asked nicely)
+
 ## Special Thanks
 
 HUDS.TF Discord - various troubleshooting and suggestions/feedback
