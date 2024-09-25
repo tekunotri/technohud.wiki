@@ -1,6 +1,6 @@
 # GAME ICON
 
-This Hud comes with a custom game.ico that makes the tf2 icon fully white instead of default
+This Hud comes with a custom `game.ico` that makes the tf2 icon fully white instead of default
 
 if you don't like that and/or want to remove/change the game icon, here's how:
 
