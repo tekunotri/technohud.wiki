@@ -80,6 +80,10 @@ some references to dmg colors
 
 loading screen (i asked nicely)
 
+### iatgink - Sayo
+
+tournament hud (slightly modified by me)
+
 ## Special Thanks
 
 HUDS.TF Discord - various troubleshooting and suggestions/feedback
