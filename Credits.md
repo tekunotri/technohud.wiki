@@ -91,3 +91,5 @@ HUDS.TF Discord - various troubleshooting and suggestions/feedback
 moki - linux playtesting
 
 Peaches - letting me use the xhud item borders (even if they didn't make the cut)
+
+Russ - 99% of the 0.50 Overheal Customization
