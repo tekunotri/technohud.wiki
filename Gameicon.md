@@ -8,7 +8,7 @@ In order to disable :
 
 * Navigate to the `resource` folder and find the file named `game.ico` then delete it to restore the original game icon (pictured below)
 
-![](https://i.imgur.com/f00xVOH.png)
+![asd](https://i.imgur.com/f00xVOH.png)
 
 In order to make your own:
 
