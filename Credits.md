@@ -4,7 +4,7 @@ This Hud would have not been possible if not for the help, references and elemen
 
 ### Hypnotize - m0rehud, lighthud & hypnotize hud
 
-Main Inspiration (m0rehud), coding style, customization system (hypnotize hud)
+Main Inspiration (m0rehud), coding style, old customization system (hypnotize hud)
 
 Lots of references and elements listed below:
 <details>
