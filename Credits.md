@@ -38,6 +38,8 @@ Lots of references and elements listed below:
 
 - Loadout Item Borders from lighthud
 
+- basefile logging system from early m0rehud logbase beta
+
 </details>
 
 ### amp-t - PaoloDefault & PZKPFW
@@ -68,7 +70,7 @@ SourceScheme (post 0.35)
 
 ### mystt - bluerose2.5
 
-green plus overheal (since 0.37)
+green plus overheal (since 0.37) and base for every overheal color
 
 ### Whisker - budhud
 
@@ -83,6 +85,10 @@ loading screen (i asked nicely)
 ### iatgink - Sayo
 
 tournament hud (slightly modified by me)
+
+### cow - huddle
+
+colored chat text
 
 ## Special Thanks
 
