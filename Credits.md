@@ -56,7 +56,7 @@ initial tf_english chat modifications
 
 ### Shredder - c-sharp
 
-WinPanel
+Both Main and Arena mode WinPanels
 
 ### Broesel - Broesel Hud
 
