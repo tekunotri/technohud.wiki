@@ -96,9 +96,9 @@ HUDS.TF Discord - various troubleshooting and suggestions/feedback
 
 moki - linux playtesting
 
-RoseyLemonz - linux playtesting 2 (slight)
+cukei -  linux playtesting 2 and using my hud for testing [hud-normalizer](https://github.com/cueki/hud-normalizer)
 
-cukei - later stages of linux playtesting and using my hud for testing [hud-normalizer](https://github.com/cueki/hud-normalizer)
+RoseyLemonz - linux playtesting 3 (just to make sure it works)
 
 Peaches - letting me use the xhud item borders (even if they didn't make the cut)
 
