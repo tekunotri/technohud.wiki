@@ -10,6 +10,6 @@
 * [COLOR THEME](https://github.com/tekunotri/technohud/wiki/Colortheme)
 * [TOURNAMENT HUD STYLE](https://github.com/tekunotri/technohud/wiki/Tournamentstyle)
 
-## ❤️ CREDITS
+## ❤️ [CREDITS](https://github.com/tekunotri/technohud/wiki/Credits)
 
-* [CREDITS](https://github.com/tekunotri/technohud/wiki/Credits)
+
