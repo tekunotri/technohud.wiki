@@ -86,7 +86,7 @@ loading screen (i asked nicely)
 
 tournament hud (slightly modified by me)
 
-### cow - huddle
+### cow/dumufa - huddle
 
 colored chat text
 
