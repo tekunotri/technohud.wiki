@@ -6,4 +6,4 @@ TF2HUDs: https://tf2huds.dev/hud/technohud
 
 gamebanana: https://gamebanana.com/mods/524418
 
-and place the unzipped folder into `tf/custom`
+and place the unzipped folder (likely named `technohud`) into `tf/custom`
