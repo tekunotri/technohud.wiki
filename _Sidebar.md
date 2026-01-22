@@ -1,4 +1,4 @@
-![](https://i.imgur.com/VXsFd1v.png)
+![](https://i.imgur.com/ZpJJDlp.png)
 
 ## ⚙️ [SETUP](https://github.com/tekunotri/technohud/wiki/Setup)
 
