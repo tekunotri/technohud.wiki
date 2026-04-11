@@ -104,4 +104,4 @@ Peaches - letting me use the xhud item borders (even if they didn't make the cut
 
 Russ - 99% of the 0.50 Overheal Customization
 
-margarinoslav - new banner
+margarinoslav - new banner and graphics
